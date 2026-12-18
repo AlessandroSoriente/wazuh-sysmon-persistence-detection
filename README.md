@@ -1,0 +1,1 @@
+# wazuh-sysmon-persistence-detection
